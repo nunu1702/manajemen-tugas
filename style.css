@@ -1,0 +1,194 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  border: none;
+}
+
+body {
+  font-family: "Courier New", Courier, monospace;
+}
+
+header {
+  background-color: aqua;
+  text-align: center;
+  padding: 1rem;
+}
+
+header h1 {
+  font-size: 2rem;
+  font-weight: 900;
+  margin-bottom: 0.8rem;
+}
+
+header h3 {
+  font-size: 1rem;
+  font-weight: 100;
+}
+
+.input-section {
+  background-color: azure;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.3rem;
+}
+
+.input-section #taskInput {
+  flex: 1;
+  font-size: 1.2rem;
+  color: black;
+  background-color: blanchedalmond;
+  padding: 1rem 3rem;
+  border: 2px solid blanchedalmond;
+  outline: none;
+  transition: border-color 0.3s;
+  border-radius: 0.4rem;
+}
+
+#taskInput:focus {
+  border-color: blue;
+}
+
+.input-section #btnTaskInput {
+  font-size: 1.2rem;
+  color: white;
+  background-color: green;
+  padding: 1rem 3rem;
+  margin-left: 1rem;
+  cursor: pointer;
+  border-radius: 0.4rem;
+}
+
+.stats-section {
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+  padding: 1rem 9rem;
+}
+
+.stats-section .stats-item .stats-number {
+  font-size: 1.9rem;
+  font-weight: bold;
+  margin-bottom: 0.6rem;
+  color: blue;
+}
+
+.content {
+  display: flex;
+  flex-direction: row;
+}
+
+.content .content-button {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 2rem 3rem 1rem 9rem;
+}
+
+.content .content-button .btn-content {
+  font-size: 1rem;
+  padding: 1rem 0.8rem;
+  border-radius: 0.7rem;
+  font-weight: 700;
+  box-shadow: rgba(240, 46, 170, 0.4) 5px 5px, 
+              rgba(240, 46, 170, 0.3) 10px 10px,
+              rgba(240, 46, 170, 0.2) 15px 15px, 
+              rgba(240, 46, 170, 0.1) 20px 20px,
+              rgba(240, 46, 170, 0.05) 25px 25px;
+  cursor: pointer;
+}
+
+/* Added active button style */
+.btn-content.active {
+  background-color: aqua;
+  font-weight: bold;
+}
+
+.btn-content:hover {
+  background-color: aqua;
+}
+
+.content .text-content {
+  flex: 1;
+  padding-top: 2rem;
+  padding-left: 2rem;
+}
+
+.content .text-content .text {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  gap: 1rem;
+  width: 90%;
+  font-size: 0.8rem;
+  margin-bottom: 1.2rem;
+  padding: 0.8rem 2rem 0.8rem 3rem;
+  box-shadow: rgba(0, 0, 0, 0.4) 0px 2px 4px,
+              rgba(0, 0, 0, 0.3) 0px 7px 13px -3px, 
+              rgba(0, 0, 0, 0.2) 0px -3px 0px inset;
+  border-radius: 8px; /* Added border radius */
+}
+
+.content .text-content .text.completed h1 {
+  text-decoration: line-through; /* Menambahkan efek coretan */
+  color: #888; /* Warna lebih redup untuk tugas selesai */
+}
+
+.content .text-content .text h1 {
+  flex: 1;
+}
+
+.content .text-content .text .btn-delete {
+  height: 1.5rem;
+  width: 1.5rem;
+  font-weight: bolder;
+  font-size: 0.6rem;
+  color: red;
+  box-shadow: rgba(0, 0, 0, 0.17) 0px -23px 25px 0px inset,
+              rgba(0, 0, 0, 0.15) 0px -36px 30px 0px inset,
+              rgba(0, 0, 0, 0.1) 0px -79px 40px 0px inset, 
+              rgba(0, 0, 0, 0.06) 0px 2px 1px,
+              rgba(0, 0, 0, 0.09) 0px 4px 2px, 
+              rgba(0, 0, 0, 0.09) 0px 8px 4px,
+              rgba(0, 0, 0, 0.09) 0px 16px 8px, 
+              rgba(0, 0, 0, 0.09) 0px 32px 16px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  border-radius: 100%;
+}
+
+.content .text-content .text .btn-delete:hover {
+  color: white;
+  background-color: red;
+}
+
+.content .text-content .text input {
+  height: 1.2rem;
+  width: 1.2rem;
+  cursor: pointer;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .stats-section {
+    padding: 1rem;
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .content {
+    flex-direction: column;
+  }
+  
+  .content .content-button {
+    padding: 1rem;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .content .text-content {
+    padding: 1rem;
+  }
+}

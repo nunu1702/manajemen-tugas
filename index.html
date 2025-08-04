@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id"> <!-- Diubah ke bahasa Indonesia -->
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manajemen Tugas</title> <!-- Judul diperbaiki -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- header start -->
+  <header>
+    <h1>APLIKASI MANAJEMEN TUGAS</h1>
+    <h3>Kelola tugas harian dengan mudah dan efisien</h3> <!-- Huruf kecil diperbaiki -->
+  </header>
+  <!-- header end -->
+
+  <!-- content start -->
+  <div class="input-section">
+    <input type="text" id="taskInput" placeholder="Masukkan tugas baru.." /> <!-- Typo diperbaiki -->
+    <button id="btnTaskInput">Tambah Tugas</button> <!-- Huruf kapital diperbaiki -->
+  </div>
+  <!-- content end -->
+
+  <!-- stats-section start -->
+  <div class="stats-section">
+    <div class="stats-item">
+      <div class="stats-number" id="totalTask">0</div>
+      <div class="stats-label">Total Tugas</div>
+    </div>
+    <div class="stats-item">
+      <div class="stats-number" id="activeTask">0</div>
+      <div class="stats-label">Tugas Aktif</div> <!-- Huruf kapital diperbaiki -->
+    </div>
+    <div class="stats-item">
+      <div class="stats-number" id="completedTask">0</div>
+      <div class="stats-label">Tugas Selesai</div> <!-- Huruf kapital diperbaiki -->
+    </div>
+  </div>
+  <!-- stats-section end -->
+
+  <!-- content-start -->
+  <div class="content">
+    <div class="content-button">
+      <button class="btn-content active" data-filter="all">Semua Tugas</button> <!-- Huruf kapital & class active -->
+      <button class="btn-content" data-filter="active">Belum Selesai</button> <!-- Huruf kapital -->
+      <button class="btn-content" data-filter="completed">Selesai</button> <!-- Huruf kapital -->
+    </div>
+    <div class="text-content" id="taskList"></div>
+  </div>
+  <!-- content-end -->
+
+  <script src="script.js"></script>
+</body>
+</html>
